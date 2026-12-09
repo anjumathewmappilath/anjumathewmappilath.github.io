@@ -112,3 +112,8 @@ h2{border-left:5px solid var(--accent);padding-left:14px}
 /* travel page */
 body.travel{--accent:#c07a10;--tint:var(--sun-bg)}
 .tile.t5{background:var(--sun-bg)}.tile.t5 span{color:#c07a10}
+
+/* home: four project cards */
+.cards.four{grid-template-columns:repeat(2,1fr)}
+.cards .card:nth-child(4){border-top-color:var(--plum)}
+@media(max-width:720px){.cards.four{grid-template-columns:1fr}}
